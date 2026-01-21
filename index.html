@@ -1,0 +1,811 @@
+﻿<!doctype html>
+<html class="no-js" lang="zxx">
+
+<head>
+   <meta charset="utf-8">
+   <meta http-equiv="x-ua-compatible" content="ie=edge">
+   <title>Pharma Global</title>
+   <meta name="description" content="">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <!-- Place favicon.ico in the root directory -->
+   <link rel="shortcut icon" type="image/x-icon" href="https://pharma-global-v.netlify.app/img/pg-content/pg-logo.png">
+   <!-- CSS here -->
+   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+   <link rel="stylesheet" href="assets/css/meanmenu.min.css">
+   <link rel="stylesheet" href="assets/css/animate.css">
+   <link rel="stylesheet" href="assets/css/swiper.min.css">
+   <link rel="stylesheet" href="assets/css/slick.css">
+   <link rel="stylesheet" href="assets/css/magnific-popup.css">
+   <link rel="stylesheet" href="assets/css/fontawesome-pro.css">
+   <link rel="stylesheet" href="assets/css/spacing.css">
+   <link rel="stylesheet" href="assets/css/main.css">
+   <link rel="stylesheet" href="assets/css/addtional.css">
+   <link rel="stylesheet" href="assets/css/new.css">
+   <style>
+      .main-menu ul li a {
+         color: #fff;
+      }
+      .sticky ul li a {
+         color: #000;
+      }
+   </style>
+</head>
+
+
+<body>
+   <!-- preloader start -->
+   <div id="preloader">
+      <div class="bd-loader-inner">
+         <div class="bd-loader" style="margin-left: unset;">
+            <img class="preloader" src="assets/imgs/icons/pg-logo.png" alt="">
+         </div>
+      </div>
+   </div>
+   <!-- preloader start -->
+
+   <!--popup-->
+   <div class="modal" id="modalpopup" data-bs-backdrop="static" data-bs-keyboard="false">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+         <div class="modal-content">
+            <div class="modal-header p-4">
+               <h4 class="modal-title ps-4">Restricted Access</h4>
+            </div>
+            <div class="modal-body p-5"> <strong> This website is intended exclusively for Healthcare Industry
+                  Professionals. </strong>
+               <p class="my-5"> By entering this site, you confirm that you are a qualified healthcare professional and
+                  acknowledge that the content provided is intended solely for professionals involved in healthcare,
+                  medical, or pharmaceutical fields. This site is not intended for patients or general consumers. </p>
+            </div>
+            <div class="modal-footer p-2" style="border: none;"> <button type="button" class="btn btn-dark btn-lg"
+                  data-bs-dismiss="modal" style="font-size: 1.5rem; padding: 0.75rem 1.5rem;">Continue to website</button>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!--popup end-->
+
+   <!-- Back to top start -->
+   <div class="backtotop-wrap cursor-pointer">
+      <svg class="backtotop-circle svg-content" width="100%" height="100%" viewbox="-1 -1 102 102">
+         <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+      </svg>
+   </div>
+   <!-- Back to top end -->
+
+   <!-- Offcanvas area start -->
+   <div class="fix">
+      <div class="offcanvas__info">
+         <div class="offcanvas__wrapper">
+            <div class="offcanvas__content">
+               <div class="offcanvas__top mb-1 d-flex justify-content-between align-items-center">
+                  <div class="offcanvas__logo">
+                     <a href="dashboard.html">
+                        <img src="assets/imgs/icons/pg-logo.png" alt="logo not found" style="width: 60px;">
+                     </a>
+                  </div>
+                  <div class="offcanvas__close">
+                     <button>
+                        <i class="fal fa-times"></i>
+                     </button>
+                  </div>
+               </div>
+               <!-- <div class="offcanvas__search mb-25">
+                  <form action="#">
+                     <input type="text" placeholder="What are you searching for?">
+                     <button type="submit"><i class="far fa-search" style="color: black;"></i></button>
+                  </form>
+               </div> -->
+               <div class="mobile-menu fix mb-40"></div>
+               <div class="offcanvas__contact mt-30 mb-20">
+                  <h4>Contact Info</h4>
+                  <ul>
+                     <li class="d-flex align-items-center">
+                        <div class="offcanvas__contact-icon mr-15">
+                           <i class="fal fa-map-marker-alt" style="color: black;"></i>
+                        </div>
+                        <div class="offcanvas__contact-text">
+                           <a target="_blank"
+                              href="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.274782879145!2d-0.14565322303621653!3d51.48982481198663!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876051e67b412cf%3A0xa440f0ee77522565!2sCambridge%20St%2C%20Pimlico%2C%20London%2C%20UK!5e0!3m2!1sen!2sin!4v1730194580594!5m2!1sen!2sin">
+                              83 Cambridge,Pimlico,London SW1V 4PS</a>
+                        </div>
+                     </li>
+                     <!-- <li class="d-flex align-items-center">
+                        <div class="offcanvas__contact-icon mr-15">
+                           <i class="far fa-phone" style="color: black;"></i>
+                        </div>
+                        <div class="offcanvas__contact-text">
+                           <a href="tel:+088889797697">+088889797697</a>
+                        </div>
+                     </li> -->
+                     <li class="d-flex align-items-center">
+                        <div class="offcanvas__contact-icon mr-15">
+                           <i class="fal fa-envelope" style="color: black;"></i>
+                        </div>
+                        <div class="offcanvas__contact-text">
+                           <a href="tel:+012-345-6789"><span
+                                 class="mailto:support@mail.com">Info@pharmaglobal.co.uk</span></a>
+                        </div>
+                     </li>
+                  </ul>
+               </div>
+               <!-- <div class="offcanvas__social">
+                  <ul>
+                     <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                     <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                     <li><a href="#"><i class="fab fa-youtube"></i></a></li>
+                     <li><a href="#"><i class="fab fa-linkedin"></i></a></li>
+                  </ul>
+               </div> -->
+            </div>
+         </div>
+      </div>
+   </div>
+   <div class="offcanvas__overlay"></div>
+   <div class="offcanvas__overlay-white"></div>
+   <!-- Offcanvas area start -->
+
+   <div class="body-overlay"></div>
+
+   <!-- Header area start -->
+   <header>
+      <div id="header-sticky" class="header-area header-2 header-transparent">
+         <div class="container-fluid">
+            <div class="mega-menu-wrapper">
+               <div class="header-main">
+                  <div class="header-left">
+                     <div class="header-logo">
+                        <a href="index.html">
+                           <img src="./assets/imgs/logo/pg-logo-1.png" alt="logo not found" style="width: 100px; filter: drop-shadow(1px 1px 0px rgba(0, 0, 0, 0.9));">
+                        </a>
+                     </div>
+                     <div class="mean__menu-wrapper d-none d-lg-block">
+                        <div class="main-menu">
+                           <nav id="mobile-menu">
+                              <ul>
+
+                                 <li>
+                                    <a href="index.html">Home</a>
+                                 </li>
+                                 <li>
+                                    <a href="about.html">About</a>
+                                 </li>
+                                 <li class="has-dropdown">
+                                    <a href="products.html">Products</a>
+                                    <ul class="submenu">
+                                       <li class="has-dropdown"><a href="antiinflamatory.html">Anti-inflammatory</a>
+                                          <ul class="submenu">
+                                             <li><a href="Diclomol-injection.html">Diclomol<sup>®</sup> Injection</a>
+                                             </li>
+                                             <li><a href="Diclomol-plus.html">Diclomol<sup>®</sup> Plus</a></li>
+                                             <li><a href="diclomol-EC.html">Diclomol<sup>®</sup> EC</a></li>
+                                             <li><a href="Diclomol-gel.html">Diclomol<sup>®</sup> Gel</a></li>
+                                             <li><a href="Diclomol-SR.html">Diclomol<sup>®</sup> SR</a></li>
+                                             <li><a href="Soludol.html">Soludol<sup>®</sup></a></li>
+                                             <li><a href="myospaz.html">Myospaz<sup>®</sup></a></li>
+                                          </ul>
+                                       </li>
+                                       <li class="has-dropdown"><a href="gasteroentrology.html">Gasteroenterology</a>
+                                          <ul class="submenu">
+                                             <li><a href="udihep-tablets.html">Udihep<sup>®</sup></a></li>
+                                             <li><a href="udihep-forte.html">Udihep<sup>®</sup> Forte</a></li>
+                                             <li><a href="zapcid.html">Zapacid<sup>®</sup></a></li>
+                                             <li><a href="movicol.html">Movicol<sup>TM</sup></a></li>
+                                             <li><a href="osmowin.html">Osmowin<sup>®</sup></a></li>
+                                          </ul>
+                                       </li>
+                                    </ul>
+                                 </li>
+
+                                 <li>
+                                    <a href="Privacy-policy.html">Privacy Policy</a>
+                                 </li>
+                                 <li>
+                                    <a href="contact.html">Contact</a>
+                                 </li>
+                              </ul>
+                           </nav>
+                           <!-- for wp -->
+                           <div class="header__hamburger ml-50 d-none">
+                              <!-- <button type="button" class="hamburger-btn offcanvas-open-btn">
+                                 <span>01</span>
+                                 <span>01</span>
+                                 <span>01</span>
+                              </button> -->
+                           </div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="" style="gap: 3rem; display: flex; flex-direction: row;">
+                     <div class="header-right d-flex align-items-center justify-content-end">
+                        <div class="header-action d-lg-inline-flex gap-3 ">
+                           <div class="header-contact-info d-md-none d-sm-none d-xl-inline-flex">
+                              <div class="header-contact-icon">
+                                 <i class="fa-regular fa-envelope fab whit"></i>
+                              </div>
+                              <div class="header-contact-text">
+                                 <h6 style="font-weight: 600;"><a class="whit"
+                                       href="mailto:info@universaltrading.co.uk">info@pharmaglobal.co.uk</a>
+                                    &nbsp;
+                                 </h6>
+                              </div>
+                           </div>
+                           <!-- <div class="header-lang-item header-lang d-none d-xl-block">
+                              <span class="header-lang-toggle" id="header-lang-toggle">English</span>
+                              <ul>
+                                 <li>
+                                    <a href="#">Spanish</a>
+                                 </li>
+                                 <li>
+                                    <a href="#">Russian</a>
+                                 </li>
+                                 <li>
+                                    <a href="#">Portuguese</a>
+                                 </li>
+                              </ul>
+                           </div> -->
+                           <!-- <div class="header-quick-access d-flex align-items-center">
+                              <button class="search-toggle-open header-search">
+                                 <span>
+                                    <svg width="23" height="23" viewBox="0 0 23 23" fill="none"
+                                       xmlns="http://www.w3.org/2000/svg">
+                                       <path d="M17.125 16.75L21.625 21.25" stroke="white" stroke-width="2"
+                                          stroke-linecap="round" stroke-linejoin="round" />
+                                       <path
+                                          d="M19.375 10C19.375 14.9706 15.3456 19 10.375 19C5.40443 19 1.375 14.9706 1.375 10C1.375 5.02943 5.40443 1 10.375 1C15.3456 1 19.375 5.02943 19.375 10Z"
+                                          stroke="white" stroke-width="2" />
+                                    </svg>
+                                 </span>
+                              </button>
+                              <div class="divider-line"></div> -->
+
+                        </div>
+                     </div>
+                     <div class="header__hamburger">
+                        <div class="sidebar__toggle">
+                           <a class="bar-icon is-white" href="javascript:void(0)">
+                              <span></span>
+                              <span class="small-dash">
+                                 <small></small>
+                              </span>
+                              <span></span>
+                           </a>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      </div>
+   </header>
+   <!-- Header area end -->
+
+   <!-- Body main wrapper start -->
+   <main style="height: auto;">
+
+   <!-- Hero section start -->
+   <section class="hero-section">
+         <div class="hero-1 style-2">
+            <!-- Background Video -->
+            <video class="hero-bg" autoplay="" loop="" muted="" playsinline=""
+               style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1;">
+               <source src="assets/imgs/video/pharma.mp4" type="video/mp4">
+               Your browser does not support the video tag.
+            </video>
+            <div class="overlay"></div>
+            <div class="container">
+               <div class="row mx-auto">
+                  <div class="col-lg-12 text-left">
+                     <div class="hero-content text-left">
+                        <h1>
+                           <span style="color: #000249;">Pharma</span>
+                           <span style="color: #ff0000;">Global</span>
+                        </h1>
+                        <p class=" video-para">
+                           Pharma Global ensures innovative healthcare solutions for<br> a growing pipeline and better lives.
+                        </p>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+   </section>
+   <!-- Hero section end -->
+
+   <!-- About area start -->
+   <section class="about-area p-relative section-space fix">
+      <div class="about__shape">
+         <img src="assets/imgs/shapes/about-shapes.png" alt="">
+      </div>
+      <div class="container">
+         <div class="row g-60 align-items-center">
+            <div class="col-xxl-6 col-xl-6 col-lg-6">
+               <div class="about-thumb-wrapper p-relative z-index-11">
+                  <div class="about-thumb w-img">
+                     <img src="assets/imgs/banner/banner-2.jpeg" alt="" style="border-radius: 10px;">
+                  </div>
+                  <div class="about-thumb-2 w-img" style="border-radius: 10px;">
+                  </div>
+                  <div class="about-dot">
+                     <img src="assets/imgs/about/dot.svg" alt="">
+                  </div>
+                  <div class="about-rectangle"></div>
+               </div>
+            </div>
+            <div class="col-xxl-6 col-xl-6 col-lg-6">
+               <div class="about-content-box wow fadeInUp" data-wow-delay=".5s">
+                  <div class="section-title-wrapper mb-30">
+                     <div class="section-subtitle">
+                        <!-- <span>About Us</span> -->
+                     </div>
+                     <h2 class="section-title">Pharma Global</h2>
+                  </div>
+                  <p>In the pharmaceutical industry, it's essential to have growing pipeline for having enough medicines
+                     in development to ensure there will always be new and improved treatments coming to the market. We
+                     take it as our responsibility to bring medicines of value to patients. Our commitment is to develop
+                     innovative products and continue to work to find new ways to help people receive medicines for
+                     healthier life.</p>
+                  <p>Pharma Global provides a wide range of pharmaceutical products to address many of the world's major
+                     healthcare needs. It in turn advances the quality of human life.</p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- Hero section end -->
+
+   <!-- Why choose area start -->
+   <section class="why-choose-area section-space" style="background: #1c4fa6;">
+      <div class="container">
+         <div class="col-xxl-4 col-xl-4 col-lg-4 text-center mx-auto">
+            <div class="section-title-wrapper-4 is-white text-center section-title-space">
+               <h2 class="section-title-4">Products</h2>
+            </div>
+         </div>
+         <div class="row gy-5">
+            <div class="col-xxl-12 col-xl-12 col-lg-12">
+               <div class="row g-3">
+                  <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                     <a href="antiinflamatory.html">
+                        <div class="why-choose-item active">
+                           <div class="why-choose-icon">
+                              <span><img src="./assets/imgs/icons/img-2.jpeg" alt=""></span>
+                           </div>
+                           <div class="why-choose-content">
+                              <h4><a href="antiinflamatory.html">Analgesics /
+                                    Anti-inflammatory</a></h4>
+                              <p>Analgesics relieve pain by blocking pain signals, while anti-inflammatory
+                                 drugs, like NSAIDs, reduce inflammation and swelling. Widely available, these
+                                 medications
+                                 help
+                                 manage everyday discomfort and chronic pain safely and effectively for various
+                                 conditions.
+                              </p>
+                           </div>
+                           <div class="why-choose-serial">
+                              <span>01</span>
+                           </div>
+                        </div>
+                     </a>
+                  </div>
+                  <div class="col-xxl-6 col-xl-6 col-lg-6 col-md-6">
+                     <a href="gasteroentrology.html">
+                        <div class="why-choose-item">
+                           <div class="why-choose-icon">
+                              <span><img src="./assets/imgs/icons/gastroenterology.jpg" alt=""></span>
+                           </div>
+                           <div class="why-choose-content">
+                              <h4><a href="gasteroentrology.html">Gastroenterology
+                                 </a></h4>
+                              <p>Gastroenterology is the medical field focused on diagnosing and treating
+                                 digestive disorders, including conditions affecting the stomach, intestines, liver, and
+                                 pancreas. Specialists in gastroenterology manage issues like acid reflux, IBS, and
+                                 liver
+                                 disease.
+                              </p>
+                           </div>
+                           <div class="why-choose-serial">
+                              <span>02</span>
+                           </div>
+                        </div>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!-- Why choose area end -->
+
+   <!--Products section-->
+   <section class="blog-area index-products  section-space d-none"
+      style="background: linear-gradient(190deg, rgba(41, 78, 149, 1) 35%, #91c0ec 100%); overflow: hidden;">
+      <div class="container">
+         <div class="col-xxl-4 col-xl-4 col-lg-4 text-center mx-auto">
+            <div class="section-title-wrapper-4 is-white text-center section-title-space">
+               <h2 class="section-title-4">Products</h2>
+            </div>
+         </div>
+         <div class="row gy-5">
+            <div class="col-xxl-6 col-xl-6 col-lg-6">
+               <div class="team-item text-center">
+                  <div class="team-thumb fix">
+                     <a href="antiinflamatory.html">
+                        <img src="./assets/imgs/icons/img-2.jpeg" alt="">
+                     </a>
+                  </div>
+                  <a href="antiinflamatory.html">
+                     <div class="team-content">
+                        <h3 class="team-title text-black products-links">Analgesics /
+                           Anti-inflammatory</h3>
+                        <p class="text-black">Analgesics relieve pain by blocking pain signals, while anti-inflammatory
+                           drugs, like NSAIDs, reduce inflammation and swelling. Widely available, these medications
+                           help
+                           manage everyday discomfort and chronic pain safely and effectively for various conditions.
+                        </p>
+                        <!-- <div class="team-social d-flex justify-content-center gap-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                     </div> -->
+                     </div>
+                  </a>
+               </div>
+            </div>
+            <div class="col-xxl-6 col-xl-6 col-lg-6">
+               <div class="team-item text-center">
+                  <a href="gasteroentrology.html">
+                     <div class="team-thumb fix">
+                        <img src="./assets/imgs/icons/gastroenterology.jpg" alt="">
+                     </div>
+                  </a>
+                  <a href="gasteroentrology.html">
+                     <div class="team-content">
+                        <h3 class="team-title text-black products-links">Gastroenterology
+
+                        </h3>
+                        <p class="text-black">Gastroenterology is the medical field focused on diagnosing and treating
+                           digestive disorders, including conditions affecting the stomach, intestines, liver, and
+                           pancreas. Specialists in gastroenterology manage issues like acid reflux, IBS, and liver
+                           disease.
+                        </p>
+                        <!-- <div class="team-social d-flex justify-content-center gap-3">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                     </div> -->
+                     </div>
+                  </a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!--Products section End-->
+
+   <!--marque start-->
+   <section class="logoMarqueeSection">
+      <div class="container" id="logoMarqueeSection">
+         <div class="default-content-container flex items-center">
+            <div class="default-content-container-inner marquee-wrapper relative overflow-hidden inline-block">
+               <div class="marquee" style="animation-duration: 40s;">
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-injection-3ml.png" title=""
+                        class="marqueelogo" style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Udiheap-forte.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-plus.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Osmowin.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-gel.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/movicol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Zapcid.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-ec.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Mysopaz.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-SR.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Sulodol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Assets-09.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+               </div>
+               <div class="marquee" style="animation-duration: 40s;">
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-injection-3ml.png" title=""
+                        class="marqueelogo" style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Udiheap-forte.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-plus.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Osmowin.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-gel.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/movicol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Zapcid.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-ec.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Mysopaz.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-SR.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Sulodol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Assets-09.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+               </div>
+               <div class="marquee" style="animation-duration: 40s;">
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-injection-3ml.png" title=""
+                        class="marqueelogo" style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Udiheap-forte.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-plus.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Osmowin.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-gel.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/movicol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Zapcid.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/diclomol-ec.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Mysopaz.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Diclomol-SR.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Sulodol.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+                  <a target="_blank"><img src="./assets/imgs/icons/Assets-09.png" title="" class="marqueelogo"
+                        style="width: auto; max-width: none;"></a>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!--Marque End-->
+
+   <!--form start-->
+   <section class="appointment-form-area section-space p-relative" style="background-color: #EDF9FD;">
+      <div class="container p-md-0">
+         <div class="row py-5 justify-content-between">
+            <div class="col-md-5 py-5 py-md-0" style="display: flex; flex-direction: column;">
+               <h3 class="appointment-input-title">Reach Us At :</h3>
+               <div class="reach-wrapper" data-aos="flip-down" data-aos-duration="1000">
+                  <div class="col-12 reach-card">
+                     <div class="row">
+                        <div class="col-md-2 icn">
+                           <div class="icn-bg">
+                              <i class="fa-regular fa-envelope"></i>
+                           </div>
+                        </div>
+                        <div class="col-md-10">
+                           <h5>Email</h5>
+                           <p class="mb-0"> Info@pharmaglobal.co.uk</p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <div class="col-12 reach-card">
+                     <div class="row">
+                        <div class="col-md-2 icn">
+                           <div class="icn-bg">
+                              <i class="fa-regular fa-location-dot"></i>
+                           </div>
+                        </div>
+                        <div class="col-md-10">
+                           <h5>Location</h5>
+                           <p class="mb-0">83 Cambridge Street, Pimlico, London</p>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+            <div class="col-md-6 py-5 py-md-0" style="display: flex; flex-direction: column;" data-aos="zoom-in-up"
+               data-aos-duration="1000">
+               <h3 class="appointment-input-title">Visit Here :</h3>
+               <div style="flex: 1;">
+                  <iframe class="rad"
+                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.274782879145!2d-0.14565322303621653!3d51.48982481198663!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876051e67b412cf%3A0xa440f0ee77522565!2sCambridge%20St%2C%20Pimlico%2C%20London%2C%20UK!5e0!3m2!1sen!2sin!4v1730194580594!5m2!1sen!2sin"
+                     width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                     referrerpolicy="no-referrer-when-downgrade"></iframe>
+               </div>
+            </div>
+         </div>
+      </div>
+   </section>
+   <!--form End-->
+
+   </main>
+   <!-- Body main wrapper end -->
+
+   <!-- Footer area start -->
+   <footer>
+      <div class="footer-area footer-bg section-space-medium">
+         <div class="container">
+            <div class="row gy-50 justify-content-between">
+               <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-12 col-sm-6">
+                  <div class="footer-widget footer-col-1">
+                     <div class="footer-logo mb-35">
+                        <a href="index.html"><img src="./assets/imgs/logo/pg-logo.png" alt="image bnot found"
+                              style="height: 130px;"></a>
+                     </div>
+                     <p>
+                        This is our global website, intended for visitors seeking information on Pharma Global
+                        high-quality pharmaceutical products.
+                     </p>
+                  </div>
+                  <div class="footer__opening d-flex align-items-start">
+                     <!-- <div class="footer-opening-icon mr-15">
+                        <span>
+                           <svg width="36" height="33" viewbox="0 0 36 33" fill="none"
+                              xmlns="http://www.w3.org/2000/svg">
+                              <path
+                                 d="M33.3525 8.27969L28.1441 29.1907C27.7732 30.7516 26.3823 31.8335 24.7749 31.8335H4.4667C2.13296 31.8335 0.463822 29.546 1.1593 27.305L7.66595 6.40966C8.11415 4.95687 9.45877 3.95215 10.9734 3.95215H29.9833C31.4516 3.95215 32.6725 4.84856 33.1826 6.08498C33.4762 6.74955 33.538 7.50692 33.3525 8.27969Z"
+                                 stroke="#EB753B" stroke-width="2" stroke-miterlimit="10"></path>
+                              <path
+                                 d="M24.1895 31.8329H31.5771C33.5708 31.8329 35.1318 30.1482 34.9927 28.1545L33.4626 7.10449"
+                                 stroke="#EB753B" stroke-width="2" stroke-miterlimit="10" stroke-linecap="round"
+                                 stroke-linejoin="round"></path>
+                              <path d="M14.4199 7.69318L16.0273 1.0166" stroke="#EB753B" stroke-width="2"
+                                 stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M24.7734 7.70752L26.2262 1" stroke="#EB753B" stroke-width="2"
+                                 stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M11.3594 16.3779H23.7236" stroke="#EB753B" stroke-width="2"
+                                 stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                              <path d="M9.81445 22.5596H22.1787" stroke="#EB753B" stroke-width="2"
+                                 stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"></path>
+                           </svg>
+                        </span>
+                     </div> -->
+                     <!-- <div class="footer-opening-content">
+                        <h4>Opening Hours</h4>
+                        <p>Mon – Sat 8:00 – 17:30 Sunday – CLOSED</p>
+                     </div> -->
+                  </div>
+               </div>
+               <div class="col-xxl-2 col-xl-2 col-lg-2 col-md-6 col-sm-6">
+                  <div class="footer-widget footer-col-2">
+                     <div class="footer-widget-title">
+                        <h4>Quick Link</h4>
+                     </div>
+                     <div class="footer-link">
+                        <ul>
+                           <li><a href="index.html">Home</a></li>
+                           <li><a href="about.html">About</a></li>
+                           <li><a href="products.html">Products</a></li>
+                           <li><a href="Privacy-policy.html">Privacy policy</a></li>
+                           <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div>
+               <!-- <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6">
+                  <div class="footer-widget footer-col-3">
+                     <div class="footer-widget-title">
+                        <h4>Support Desk</h4>
+                     </div>
+                     <div class="footer-link">
+                        <ul>
+                           <li><a href="#">Teams</a></li>
+                           <li><a href="#">Careers</a></li>
+                           <li><a href="#">How its work</a></li>
+                           <li><a href="#">Feedback</a></li>
+                           <li><a href="#">Technology</a></li>
+                           <li><a href="#">Privacy policy</a></li>
+                        </ul>
+                     </div>
+                  </div>
+               </div> -->
+               <div class="col-xxl-4 col-xl-4 col-lg-4 col-md-6 col-sm-6">
+                  <div class="footer-widget footer-col-4">
+                     <!-- <div class="footer-widget-title">
+                        <h4>Working Hours</h4>
+                     </div> -->
+                     <div class="footer-working">
+                        <div class="footer-working-info">
+                           <div class="theme-social">
+                              <a href="mailto:info@universaltrading.co.uk"><i class="fa-regular fa-envelope"></i></a>
+                           </div>
+
+                           <h6 style="padding-left: 15px;"> Info@pharmaglobal.co.uk</h6>
+
+                        </div>
+                        <!-- <div class="footer-working-info">
+                           <a href="#"><i class="fa-regular fa-phone"></i></a>
+                           <h6>Closed</h6>
+                        </div> -->
+
+                        <div class="footer-working-info">
+                           <div class="theme-social">
+                              <a href="https://www.google.com/maps/place/Cambridge+St,+Pimlico,+London,+UK/@51.4898248,-0.1456532,17z/data=!3m1!4b1!4m6!3m5!1s0x4876051e67b412cf:0xa440f0ee77522565!8m2!3d51.4898215!4d-0.1430783!16s%2Fg%2F1vrq931l?entry=tts&g_ep=EgoyMDI0MTEwNi4wIPu8ASoASAFQAw%3D%3D"
+                                 target="_blank"><i class="fa-solid fa-location-dot"></i></a>
+                           </div>
+                           <h6 style="padding-left: 15px;">83 Cambridge Street,Pimlico,London SW1V 4PS</h6>
+                        </div>
+                     </div>
+                     <!-- <div class="footer-info mb-35">
+                        <div class="footer-info-item d-flex align-items-start">
+                           <div class="footer-info-icon mr-20">
+                              <span> <i class="fa-solid fa-location-dot"></i></span>
+                           </div>
+                           <div class="footer-info-text">
+                              <a target="_blank"
+                                 href="https://www.google.com/maps/place/Orville+St,+La+Presa,+CA+91977,+USA/@32.7092048,-117.0082772,17z/data=!3m1!4b1!4m5!3m4!1s0x80d9508a9aec8cd1:0x72d1ac1c9527b705!8m2!3d32.7092003!4d-117.0060885">711-2880
+                                 Nulla St.</a>
+                           </div>
+                        </div>
+                        <div class="footer-info-item d-flex align-items-start">
+                           <div class="footer-info-icon mr-20">
+                              <span><i class="fa-solid fa-envelope"></i></span>
+                           </div>
+                           <div class="footer-info-text">
+                              <a href="mailto:info@pharmaglobal.co.uk">info@pharmaglobal.co.uk</a>
+                           </div>
+                        </div>
+                        <div class="footer-info-item d-flex align-items-start">
+                           <div class="footer-info-icon mr-20">
+                              <span><i class="fa-solid fa-phone"></i></span>
+                           </div>
+                           <div class="footer-info-text">
+                              <a href="tel:012-345-6789">+964 742 44 763</a>
+                           </div>
+                        </div>
+                     </div> -->
+                     <!-- <div class="theme-social">
+                        <a href="mailto:info@universaltrading.co.uk"><i class="fa-regular fa-envelope"></i></a>
+                        <a href="#"><i class="fa-regular fa-phone"></i></a>
+                        <a href="https://www.google.com/maps/place/Cambridge+St,+Pimlico,+London,+UK/@51.4898248,-0.1456532,17z/data=!3m1!4b1!4m6!3m5!1s0x4876051e67b412cf:0xa440f0ee77522565!8m2!3d51.4898215!4d-0.1430783!16s%2Fg%2F1vrq931l?entry=tts&g_ep=EgoyMDI0MTEwNi4wIPu8ASoASAFQAw%3D%3D"
+                           target="_blank"><i class="fa-solid fa-location-dot"></i></a>
+
+                     </div> -->
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+      <div style="background: #294e95;">
+         <div class="container">
+            <div class="fotter-bottom theme-bg-1 pt-10 pb-10" style="background: #294e95;">
+               <div class="footer-copyright-text text-center d-flex justify-content-between" style="align-items: center;">
+                  <p class="m-0">© All Rights Reserved <a href="#">Pharma Global
+                     </a></p>
+                  <p class="m-0">
+                     <a href="./t&c.html">Terms & Conditions</a>
+                  </p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </footer>
+   <!-- Footer area end -->
+
+   <a href="mailto:info@pharmaglobal.co.uk" class="floating-email-button">
+      <i class="fa-regular fa-envelope"></i>
+   </a>
+
+   <!-- JS here -->
+   <script src="assets/js/jquery-3.6.0.min.js"></script>
+   <script src="assets/js/waypoints.min.js"></script>
+   <script src="assets/js/bootstrap.bundle.min.js"></script>
+   <script src="assets/js/meanmenu.min.js"></script>
+   <script src="assets/js/swiper.min.js"></script>
+   <script src="assets/js/slick.min.js"></script>
+   <script src="assets/js/magnific-popup.min.js"></script>
+   <script src="assets/js/counterup.js"></script>
+   <script src="assets/js/wow.js"></script>
+   <script src="assets/js/ajax-form.js"></script>
+   <script src="assets/js/beforeafter.jquery-1.0.0.min.js"></script>
+   <script src="assets/js/main.js"></script>
+   <script src="https://polyfill.io/v3/polyfill.min.js?features=IntersectionObserver"></script>
+   <script src="assets/js/additional.js"></script>
+</body>
+
+</html>
