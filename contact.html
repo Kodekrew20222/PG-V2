@@ -354,6 +354,107 @@
             </div>
          </div>
       </div>
+
+
+<section class="enquiry-form-section">
+    <div class="enquiry-form">
+        <div class="row">
+            <div class="section-title-wrapper-2 text-center section-title-space">
+                <h2 class="section-title mb-20">Get In Touch</h2>
+            </div>
+        </div>
+
+        <div class="row">
+            
+            <form name="myForm" id="contact-form" method="post" class="">
+
+                <!-- Row 1 -->
+                <div class="row my-5">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" name="name" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" name="email" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="row my-5">
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <input type="number" placeholder="Phone Number" name="phone" required>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="form-group">
+                            <input type="text" placeholder="Company Name" name="company" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 3 -->
+                <div class="row my-5">
+                    <div class="col-md-12">
+                        <div class="form-group full-width">
+                            <select name="enquiry_type" required>
+                                <option value="">Dropdown for enquiry</option>
+                                <option value="a">aaaaaa</option>
+                                <option value="b">bbbbb</option>
+                                <option value="c">cccc</option>
+                                <option value="c">ddd</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 4 -->
+                <div class="row my-5">
+                    <div class="col-md-12">
+                        <div class="form-group full-width">
+                            <textarea name="message" placeholder="Your Message" required></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 5 -->
+                <div class="row my-5">
+                    <div class="col-md-12">
+                        <div class="form-group full-width submit-wrap">
+                            <button type="submit" class="fill-btn">
+                                <span class="fill-btn-inner">
+                                    <span class="fill-btn-normal">Submit</span>
+                                    <span class="fill-btn-hover">Submit</span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       <div class="container-fluid p-0 m-0">
          <iframe class="rad"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2484.274963347916!2d-0.1430783!3d51.4898215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4876051e67b412cf%3A0xa440f0ee77522565!2sCambridge%20St%2C%20Pimlico%2C%20London%2C%20UK!5e0!3m2!1sen!2sin!4v1731407416766!5m2!1sen!2sin"
@@ -457,6 +558,31 @@
    <script src="assets/js/ajax-form.js"></script>
    <script src="assets/js/beforeafter.jquery-1.0.0.min.js"></script>
    <script src="assets/js/main.js"></script>
+
+
+     <script>
+            document.getElementById("contact-form").addEventListener("submit",
+                function (e) {
+                const submitBtn=this.querySelector('button[type="submit"]')
+                submitBtn.disabled = true;
+            submitBtn.innerText = "Uploading...";
+                    e.preventDefault();
+                    const formData = new FormData(this);
+                    fetch("https://script.google.com/macros/s/AKfycbxotbc2xo5mFhiscsEkvKAZcjFrdX6VQSudNkTqQ4abqeaVMgRKA-1XXm-m-Tfouao/exec", {
+                        method: "POST",
+                        body: formData
+                    })
+                        .then(res => res.text())
+                        .then(data => {
+                            alert("Form submitted successfully!");
+                            console.log(data);
+                        })
+                        .catch(err => {
+                            alert("Error submitting form.");
+                            console.error(err);
+                        });
+                });
+        </script>
 </body>
 
 </html>

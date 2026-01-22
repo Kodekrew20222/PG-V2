@@ -14479,6 +14479,93 @@ only screen and (min-width: 576px) and (max-width: 767px) {
   padding-bottom: 80px;
 }
 
+
+
+
+
+
+.enquiry-form-section {
+
+/* #e9e6e6, #f3f3f3 */
+margin-top: -60px;
+margin-bottom: 49px;
+  background: linear-gradient(135deg, white, white);
+  padding-top: 30px;     
+  padding-bottom: 70px;
+}
+
+.section-title-wrapper-2 {
+  margin-bottom: 25px;
+}
+.enquiry-form {
+  max-width: 1100px;
+   margin: auto; 
+
+  padding: 40px;
+  background: linear-gradient(135deg, #e9e6e6, #f3f3f3);
+  border-radius: 14px;
+   /* box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);  */
+}
+
+.form-g
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 18px 20px;
+  font-size: 15px;
+
+  outline: none;
+  background: #fff;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #999;
+}
+
+/*  effect */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: red;
+  box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.15);
+}
+
+/* Dropdown fix */
+.form-group select {
+  appearance: none;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg width='14' height='8' viewBox='0 0 14 8' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1' stroke='%23666' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 14px;
+}
+
+.form-group textarea {
+  height: 200px;
+  resize: none;
+}
+
+.full-width {
+  grid-column: span 2;
+}
+
+/* Submit button */
+
+
+
+.submit-wrap {
+  text-align: center;
+  margin-top: 10px;
+}
+
+
+
 @media (max-width: 575px),
 only screen and (min-width: 576px) and (max-width: 767px),
 only screen and (min-width: 768px) and (max-width: 991px) {
